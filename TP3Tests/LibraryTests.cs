@@ -1,4 +1,6 @@
-﻿namespace TP3Tests
+﻿using TP3_ETU;
+
+namespace TP3Tests
 {
     public class LibraryTests
     {
